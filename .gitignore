@@ -1,0 +1,8 @@
+canteen.db
+__pycache__/
+.pytest_cache/
+data/menu.csv
+data/orders.csv
+*.mp4
+*.wav
+.env
